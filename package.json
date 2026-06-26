@@ -1,6 +1,6 @@
 {
   "name": "contrarianai-audit-report-generator",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Consumes outputs from context-inspector, retrieval-auditor, tool-call-grader, and predictor-corrector, emits a unified audit report in markdown / HTML / JSON. The technical foundation of the Audit-in-a-Box SKU.",
   "bin": {
     "contrarianai-audit-report-generator": "./cli.js",
@@ -14,8 +14,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/kevin-luddy39/contrarianAI.git",
-    "directory": "tools/audit-report-generator"
+    "url": "git+https://github.com/kevin-luddy39/contrarianai-audit-report-generator.git"
   },
   "author": {
     "name": "Kevin Luddy",
@@ -30,5 +29,9 @@
     "bell-tuning",
     "contrarianai"
   ],
-  "dependencies": {}
+  "dependencies": {},
+  "homepage": "https://github.com/kevin-luddy39/contrarianai-audit-report-generator#readme",
+  "bugs": {
+    "url": "https://github.com/kevin-luddy39/contrarianai-audit-report-generator/issues"
+  }
 }
